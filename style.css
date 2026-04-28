@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    background-color: whitesmoke;
+}
+
+.container {
+    box-shadow: 2px 2px 4px black;
+    /* padding: 10px; */
+    padding: 10px 20px;
+    width: 500px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.login-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input {
+    padding: 3px;
+    width: 200px;
+}
+
+button {
+    margin: 1rem 0;
+    padding: 5px 10px;
+    font-size: 1.3rem;
+}
